@@ -2,7 +2,7 @@
 
 A website to organize the schedule of a volunteer tech team.
 
-It shows who is on duty for the next event (Wednesday night, Sunday morning and Sunday night), based on the current date, and rotates the team automatically.
+It will show who is on duty for the next event (Wednesday night, Sunday morning and Sunday night), based on the current date, and rotate the team automatically.
 
 ## Status
 
