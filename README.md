@@ -13,4 +13,4 @@ In development. My first project, built with plain HTML, CSS and JavaScript.
 - [ ] Show the next event based on today's date
 - [ ] Register the team members
 - [ ] Rotate the team automatically
-- [ ] Publish with GitHub Pages
+- [X] Publish with GitHub Pages
