@@ -1,0 +1,30 @@
+// Cultos da semana. dia: 0 = domingo, 3 = quarta
+const cultos = [
+  { nome: "Quarta à noite", dia: 3, hora: 19, minuto: 30, ordem: 0 },
+  { nome: "Domingo de manhã", dia: 0, hora: 9, minuto: 0, ordem: 1 },
+  { nome: "Domingo à noite", dia: 0, hora: 18, minuto: 0, ordem: 2 },
+];
+
+function proximoCulto(agora) {
+  let maisPerto = null;
+
+  for (const culto of cultos) {
+    const data = new Date(agora);
+    data.setHours(culto.hora, culto.minuto, 0, 0);
+
+    const diasQueFaltam = (culto.dia - agora.getDay() + 7) % 7;
+    data.setDate(data.getDate() + diasQueFaltam);
+
+    if (data < agora) {
+      data.setDate(data.getDate() + 7);
+    }
+
+    if (maisPerto === null || data < maisPerto.data) {
+      maisPerto = { nome: culto.nome, data: data, ordem: culto.ordem };
+    }
+  }
+
+  return maisPerto;
+}
+
+console.log(proximoCulto(new Date()));
