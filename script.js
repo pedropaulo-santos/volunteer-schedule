@@ -9,7 +9,7 @@ const cultos = [
 const equipe = [
   { nome: "Mazinho", funcao: "Som" },
   { nome: "Laert", funcao: "Som" },
-  { nome: "lucas.C", funcao: "Som" },
+  { nome: "Lucas C", funcao: "Som" },
   { nome: "Claudio", funcao: "Som" },
   { nome: "Pedro", funcao: "Projeção" },
   { nome: "Davi", funcao: "Projeção" },
@@ -46,3 +46,11 @@ function proximoCulto(agora) {
 const data = proximo.data.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
 const hora = proximo.data.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
 document.getElementById("proximo-culto").textContent = `${proximo.nome}, ${data} às ${hora}`;
+
+const lista = document.getElementById("lista-equipe");
+
+for (const pessoa of equipe) {
+  const item = document.createElement("li");
+  item.textContent = `${pessoa.funcao}: ${pessoa.nome}`;
+  lista.appendChild(item);
+}
