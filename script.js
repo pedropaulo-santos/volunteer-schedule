@@ -5,6 +5,21 @@ const cultos = [
   { nome: "Domingo à noite", dia: 0, hora: 18, minuto: 0, ordem: 2 },
 ];
 
+// Equipe técnica: cada pessoa é um objeto com nome e função
+const equipe = [
+  { nome: "Mazinho", funcao: "Som" },
+  { nome: "Laert", funcao: "Som" },
+  { nome: "lucas.C", funcao: "Som" },
+  { nome: "Claudio", funcao: "Som" },
+  { nome: "Pedro", funcao: "Projeção" },
+  { nome: "Davi", funcao: "Projeção" },
+  { nome: "Lucas", funcao: "Projeção" },
+  { nome: "Luiz", funcao: "Transmissão" },
+  { nome: "Pedro", funcao: "Transmissão" },
+  { nome: "Marcos", funcao: "Iluminação" },
+  { nome: "Gabriel", funcao: "Iluminação" },
+];
+
 function proximoCulto(agora) {
   let maisPerto = null;
 
