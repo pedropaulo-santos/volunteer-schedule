@@ -27,6 +27,7 @@ function proximoCulto(agora) {
   return maisPerto;
 }
 
+ const proximo = proximoCulto(new Date());
 const data = proximo.data.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
 const hora = proximo.data.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
 document.getElementById("proximo-culto").textContent = `${proximo.nome}, ${data} às ${hora}`;
