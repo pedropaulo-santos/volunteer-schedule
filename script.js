@@ -27,4 +27,5 @@ function proximoCulto(agora) {
   return maisPerto;
 }
 
-console.log(proximoCulto(new Date()));
+const proximo = proximoCulto(new Date());
+document.getElementById("proximo-culto").textContent = proximo.nome;
